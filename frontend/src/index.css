@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg: 248 250 252;
+    --surface: 255 255 255;
+    --surface-elevated: 241 245 249;
+    --border: 226 232 240;
+    --accent: 99 102 241;
+    --accent-muted: 129 140 248;
+    --text-muted: 100 116 139;
+  }
+
+  .dark {
+    --bg: 9 9 11;
+    --surface: 24 24 27;
+    --surface-elevated: 39 39 42;
+    --border: 63 63 70;
+    --accent: 129 140 248;
+    --accent-muted: 99 102 241;
+    --text-muted: 161 161 170;
+  }
+
+  body {
+    @apply bg-[rgb(var(--bg))] text-zinc-900 antialiased dark:text-zinc-100;
+  }
+}
